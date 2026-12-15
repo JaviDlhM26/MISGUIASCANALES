@@ -16,9 +16,9 @@
   <!-- Deportes (mi.tv, winplay.co, gatotv.com y epgshare01.online) -->
   <channel site="mi.tv" site_id="co#win-sports" lang="es" xmltv_id="WinSports.co">Win Sports</channel>
   <channel site="winplay.co" site_id="winsportsplus" lang="es" xmltv_id="WinPlusFutbol.co">Win+ Fútbol</channel>
-  <channel site="epgshare01.online" site_id="CO1#DSPORTS.(COL).(DTSC).co" lang="es" xmltv_id="DSports.co">DSports</channel>
-  <channel site="epgshare01.online" site_id="CO1#DSPORTS.2.(DTS2).co" lang="es" xmltv_id="DSports2.co">DSports 2</channel>
-  <channel site="epgshare01.online" site_id="CO1#DSPORTS.+(DTS+).co" lang="es" xmltv_id="DSportsPlus.co">DSports+</channel>
+ <channel site="dazn.com" site_id="co#j3t3bm9a24oj1haqi4i0171r8" lang="es" xmltv_id="DSports.co">DSports</channel>
+<channel site="dazn.com" site_id="cl#1iv7stnm5m5751dpyxhe42siyt" lang="es" xmltv_id="DSports2.co">DSports 2</channel>
+<channel site="dazn.com" site_id="cl#q9cb6hh0qgrk1hhd0nyojccbl" lang="es" xmltv_id="DSportsPlus.co">DSports+</channel>
   <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="ESPN.co">ESPN</channel>
   <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="ESPN2.co">ESPN 2</channel>
   <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="ESPN3.co">ESPN 3</channel>
@@ -39,7 +39,7 @@
   <channel site="mi.tv" site_id="co#disney-multicountry" lang="es" xmltv_id="DisneyChannel.co">Disney Channel</channel>
   <channel site="mi.tv" site_id="co#disney-jr-norte" lang="es" xmltv_id="DisneyJunior.co">Disney Junior</channel>
   <channel site="mi.tv" site_id="co#tooncast" lang="es" xmltv_id="Tooncast.co">Tooncast</channel>
-  <channel site="mi.tv" site_id="co#hbo" lang="es" xmltv_id="HBO.co">HBO</channel>
-  <channel site="mi.tv" site_id="co#hbo-2" lang="es" xmltv_id="HBO2.co">HBO 2</channel>
-  <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="HBOFamily.co">HBO Family</channel>
+    <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="HBOFamily.co">HBO Family</channel>
+<channel site="gatotv.com" site_id="hbo_latinoamerica" lang="es" xmltv_id="HBO.co">HBO</channel>
+<channel site="gatotv.com" site_id="hbo_2_latinoamerica" lang="es" xmltv_id="HBO2.co">HBO 2</channel>
 </channels>
