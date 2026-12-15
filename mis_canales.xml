@@ -19,10 +19,10 @@
  <channel site="dazn.com" site_id="co#j3t3bm9a24oj1haqi4i0171r8" lang="es" xmltv_id="DSports.co">DSports</channel>
 <channel site="dazn.com" site_id="cl#1iv7stnm5m5751dpyxhe42siyt" lang="es" xmltv_id="DSports2.co">DSports 2</channel>
 <channel site="dazn.com" site_id="cl#q9cb6hh0qgrk1hhd0nyojccbl" lang="es" xmltv_id="DSportsPlus.co">DSports+</channel>
-  <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="ESPN.co">ESPN</channel>
-  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="ESPN2.co">ESPN 2</channel>
-  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="ESPN3.co">ESPN 3</channel>
-  <channel site="gatotv.com" site_id="espn_4_colombia" lang="es" xmltv_id="ESPN4.co">ESPN 4</channel>
+  <channel site="gatotv.com" site_id="espn_argentina" lang="es" xmltv_id="ESPN.co">ESPN</channel>
+<channel site="gatotv.com" site_id="espn_2_argentina" lang="es" xmltv_id="ESPN2.co">ESPN 2</channel>
+<channel site="gatotv.com" site_id="espn_3_argentina" lang="es" xmltv_id="ESPN3.co">ESPN 3</channel>
+<channel site="gatotv.com" site_id="espn_4_argentina" lang="es" xmltv_id="ESPN4.co">ESPN 4</channel>
   <channel site="gatotv.com" site_id="espn_5_colombia" lang="es" xmltv_id="ESPN5.co">ESPN 5</channel>
   <channel site="gatotv.com" site_id="espn_6_colombia" lang="es" xmltv_id="ESPN6.co">ESPN 6</channel>
   <channel site="gatotv.com" site_id="espn_7_colombia" lang="es" xmltv_id="ESPN7.co">ESPN 7</channel>
