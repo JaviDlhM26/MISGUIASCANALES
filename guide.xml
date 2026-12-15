@@ -1,155 +1,85 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261215">
 <channel id="CaracolTV.co"><display-name>Caracol TV</display-name><icon src="https://i.imgur.com/WbfdJbk.png"/></channel>
 <channel id="RCN.co"><display-name>Canal RCN</display-name></channel>
-<programme start="20261215050000 +0000" stop="20261215054500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
-<programme start="20261215054500 +0000" stop="20261215060000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
-<programme start="20261215063000 +0000" stop="20261215091500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261215091500 +0000" stop="20261215094500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261215100000 +0000" stop="20261215101500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
-<programme start="20261215101500 +0000" stop="20261215103000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261215103000 +0000" stop="20261215140000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261215140000 +0000" stop="20261215163000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261215163000 +0000" stop="20261215173000 +0000" channel="CaracolTV.co"><title lang="es">Rosalinda</title></programme>
-<programme start="20261215173000 +0000" stop="20261215203000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261215203000 +0000" stop="20261215213000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
-<programme start="20261215213000 +0000" stop="20261215224500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
-<programme start="20261215224500 +0000" stop="20261216000000 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
-<programme start="20261216000000 +0000" stop="20261216013000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261216013000 +0000" stop="20261216030000 +0000" channel="CaracolTV.co"><title lang="es">Yo Me Llamo</title></programme>
-<programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="CaracolTV.co"><title lang="es">¿En que lío me metí?</title></programme>
-<programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="CaracolTV.co"><title lang="es">Rafael Orozco, el idolo</title></programme>
-<programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="CaracolTV.co"><title lang="es">Última Edición</title></programme>
-<programme start="20261216050000 +0000" stop="20261216054500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
-<programme start="20261216054500 +0000" stop="20261216060000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261216060000 +0000" stop="20261216063000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
-<programme start="20261216063000 +0000" stop="20261216091500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261216091500 +0000" stop="20261216094500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261216094500 +0000" stop="20261216100000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261216100000 +0000" stop="20261216101500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
-<programme start="20261216101500 +0000" stop="20261216103000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261216103000 +0000" stop="20261216140000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261216140000 +0000" stop="20261216163000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261216163000 +0000" stop="20261216173000 +0000" channel="CaracolTV.co"><title lang="es">Maria Mercedes</title></programme>
-<programme start="20261216173000 +0000" stop="20261216203000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261216203000 +0000" stop="20261216213000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
-<programme start="20261216213000 +0000" stop="20261216224500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
-<programme start="20261216224500 +0000" stop="20261217000000 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
-<programme start="20261217000000 +0000" stop="20261217013000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261217013000 +0000" stop="20261217030000 +0000" channel="CaracolTV.co"><title lang="es">Yo Me Llamo</title></programme>
-<programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="CaracolTV.co"><title lang="es">¿En que lío me metí?</title></programme>
-<programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="CaracolTV.co"><title lang="es">Rafael Orozco, el idolo</title></programme>
-<programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="CaracolTV.co"><title lang="es">Última edición</title></programme>
-<programme start="20261217050000 +0000" stop="20261217054500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
-<programme start="20261217054500 +0000" stop="20261217060000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261217060000 +0000" stop="20261217063000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
-<programme start="20261217063000 +0000" stop="20261217091500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261217091500 +0000" stop="20261217094500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261217094500 +0000" stop="20261217100000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261217100000 +0000" stop="20261217101500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
-<programme start="20261217101500 +0000" stop="20261217103000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261217103000 +0000" stop="20261217140000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261217140000 +0000" stop="20261217163000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261217163000 +0000" stop="20261217173000 +0000" channel="CaracolTV.co"><title lang="es">María Mercedes</title></programme>
-<programme start="20261217173000 +0000" stop="20261217203000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261217203000 +0000" stop="20261217213000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
-<programme start="20261217213000 +0000" stop="20261217224500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
-<programme start="20261217224500 +0000" stop="20261217234500 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
-<programme start="20261217234500 +0000" stop="20261218000000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="CaracolTV.co"><title lang="es">Noticiero del senado</title></programme>
-<programme start="20261218003000 +0000" stop="20261218013000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="CaracolTV.co"><title lang="es">Yo Me Llamo</title></programme>
-<programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="CaracolTV.co"><title lang="es">¿En que lío me metí?</title></programme>
-<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="CaracolTV.co"><title lang="es">Rafael Orozco, el idolo</title></programme>
-<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="CaracolTV.co"><title lang="es">Última Edición</title></programme>
-<programme start="20261218050000 +0000" stop="20261218054500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
-<programme start="20261218054500 +0000" stop="20261218060000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
-<programme start="20261218063000 +0000" stop="20261218091500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261218091500 +0000" stop="20261218094500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
-<programme start="20261218094500 +0000" stop="20261218100000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
-<programme start="20261218100000 +0000" stop="20261218101500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
-<programme start="20261218101500 +0000" stop="20261218103000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261218103000 +0000" stop="20261218140000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261218140000 +0000" stop="20261218163000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
-<programme start="20261218163000 +0000" stop="20261218173000 +0000" channel="CaracolTV.co"><title lang="es">Maria Mercedes</title></programme>
-<programme start="20261218173000 +0000" stop="20261218203000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
-<programme start="20261218203000 +0000" stop="20261218213000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
-<programme start="20261218213000 +0000" stop="20261218224500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
-<programme start="20261218224500 +0000" stop="20261219000000 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
-<programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="RCN.co"><title lang="es">Tu Tele</title></programme>
-<programme start="20261215053000 +0000" stop="20261215070000 +0000" channel="RCN.co"><title lang="es">Amor a la Plancha</title></programme>
-<programme start="20261215070000 +0000" stop="20261215080000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261215080000 +0000" stop="20261215091000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
-<programme start="20261215091000 +0000" stop="20261215100000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
-<programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261215120000 +0000" stop="20261215143000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
-<programme start="20261215143000 +0000" stop="20261215173000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261215173000 +0000" stop="20261215193000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261215193000 +0000" stop="20261215203000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261215203000 +0000" stop="20261215220000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="RCN.co"><title lang="es">Ana de nadie</title></programme>
-<programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="RCN.co"><title lang="es">Masterchef Celebrity Colombia</title></programme>
-<programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="RCN.co"><title lang="es">Enfermeras</title></programme>
-<programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="RCN.co"><title lang="es">Los Comediantes de La Noche</title></programme>
-<programme start="20261216060000 +0000" stop="20261216073000 +0000" channel="RCN.co"><title lang="es">Amor a la plancha</title></programme>
-<programme start="20261216073000 +0000" stop="20261216083000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261216083000 +0000" stop="20261216091000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
-<programme start="20261216091000 +0000" stop="20261216100000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
-<programme start="20261216110000 +0000" stop="20261216120000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261216120000 +0000" stop="20261216143000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
-<programme start="20261216143000 +0000" stop="20261216161000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261216161000 +0000" stop="20261216162000 +0000" channel="RCN.co"><title lang="es">Novena de Aguinaldo</title></programme>
-<programme start="20261216162000 +0000" stop="20261216173000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261216173000 +0000" stop="20261216193000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261216193000 +0000" stop="20261216203000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261216203000 +0000" stop="20261216220000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="RCN.co"><title lang="es">Ana de nadie</title></programme>
-<programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="RCN.co"><title lang="es">Masterchef Celebrity Colombia</title></programme>
-<programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="RCN.co"><title lang="es">Enfermeras</title></programme>
-<programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="RCN.co"><title lang="es">Los Comediantes de La Noche</title></programme>
-<programme start="20261217060000 +0000" stop="20261217073000 +0000" channel="RCN.co"><title lang="es">Amor a la Plancha</title></programme>
-<programme start="20261217073000 +0000" stop="20261217083000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261217083000 +0000" stop="20261217091000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
-<programme start="20261217091000 +0000" stop="20261217100000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
-<programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261217120000 +0000" stop="20261217143000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
-<programme start="20261217143000 +0000" stop="20261217161000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261217161000 +0000" stop="20261217162000 +0000" channel="RCN.co"><title lang="es">Novena de Aguinaldo</title></programme>
-<programme start="20261217162000 +0000" stop="20261217173000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261217173000 +0000" stop="20261217193000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261217193000 +0000" stop="20261217203000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261217203000 +0000" stop="20261217220000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="RCN.co"><title lang="es">Noticiero de la Cámara</title></programme>
-<programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="RCN.co"><title lang="es">Ana de nadie</title></programme>
-<programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="RCN.co"><title lang="es">Masterchef Celebrity Colombia</title></programme>
-<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="RCN.co"><title lang="es">Enfermeras</title></programme>
-<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="RCN.co"><title lang="es">Los Comediantes de La Noche</title></programme>
-<programme start="20261218060000 +0000" stop="20261218073000 +0000" channel="RCN.co"><title lang="es">Amor a la plancha</title></programme>
-<programme start="20261218073000 +0000" stop="20261218083000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261218083000 +0000" stop="20261218091000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
-<programme start="20261218091000 +0000" stop="20261218100000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
-<programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261218120000 +0000" stop="20261218143000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
-<programme start="20261218143000 +0000" stop="20261218161000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261218161000 +0000" stop="20261218162000 +0000" channel="RCN.co"><title lang="es">Novena de Aguinaldo</title></programme>
-<programme start="20261218162000 +0000" stop="20261218173000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
-<programme start="20261218173000 +0000" stop="20261218193000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
-<programme start="20261218193000 +0000" stop="20261218203000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261218203000 +0000" stop="20261218220000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261215033000 +0000" stop="20261215061500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261215061500 +0000" stop="20261215064500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261215064500 +0000" stop="20261215070000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
+<programme start="20261215070000 +0000" stop="20261215071500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
+<programme start="20261215071500 +0000" stop="20261215073000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
+<programme start="20261215073000 +0000" stop="20261215110000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261215110000 +0000" stop="20261215133000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
+<programme start="20261215133000 +0000" stop="20261215143000 +0000" channel="CaracolTV.co"><title lang="es">Rosalinda</title></programme>
+<programme start="20261215143000 +0000" stop="20261215173000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261215173000 +0000" stop="20261215183000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
+<programme start="20261215183000 +0000" stop="20261215194500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
+<programme start="20261215194500 +0000" stop="20261215210000 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
+<programme start="20261215210000 +0000" stop="20261215223000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261215223000 +0000" stop="20261216000000 +0000" channel="CaracolTV.co"><title lang="es">Yo Me Llamo</title></programme>
+<programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="CaracolTV.co"><title lang="es">¿En que lío me metí?</title></programme>
+<programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="CaracolTV.co"><title lang="es">Rafael Orozco, el idolo</title></programme>
+<programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="CaracolTV.co"><title lang="es">Última Edición</title></programme>
+<programme start="20261216020000 +0000" stop="20261216024500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
+<programme start="20261216024500 +0000" stop="20261216030000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
+<programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
+<programme start="20261216033000 +0000" stop="20261216061500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261216033000 +0000" stop="20261216061500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261216061500 +0000" stop="20261216064500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261216064500 +0000" stop="20261216070000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
+<programme start="20261216070000 +0000" stop="20261216071500 +0000" channel="CaracolTV.co"><title lang="es">La Finca de Hoy</title></programme>
+<programme start="20261216071500 +0000" stop="20261216073000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
+<programme start="20261216073000 +0000" stop="20261216110000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261216110000 +0000" stop="20261216133000 +0000" channel="CaracolTV.co"><title lang="es">Día a día I</title></programme>
+<programme start="20261216133000 +0000" stop="20261216143000 +0000" channel="CaracolTV.co"><title lang="es">Maria Mercedes</title></programme>
+<programme start="20261216143000 +0000" stop="20261216173000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261216173000 +0000" stop="20261216183000 +0000" channel="CaracolTV.co"><title lang="es">Ciudad lejana</title></programme>
+<programme start="20261216183000 +0000" stop="20261216194500 +0000" channel="CaracolTV.co"><title lang="es">Alas rotas</title></programme>
+<programme start="20261216194500 +0000" stop="20261216210000 +0000" channel="CaracolTV.co"><title lang="es">Destinos cruzados</title></programme>
+<programme start="20261216210000 +0000" stop="20261216223000 +0000" channel="CaracolTV.co"><title lang="es">Noticias Caracol</title></programme>
+<programme start="20261216223000 +0000" stop="20261217000000 +0000" channel="CaracolTV.co"><title lang="es">Yo Me Llamo</title></programme>
+<programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="CaracolTV.co"><title lang="es">¿En que lío me metí?</title></programme>
+<programme start="20261217010000 +0000" stop="20261217013000 +0000" channel="CaracolTV.co"><title lang="es">Rafael Orozco, el idolo</title></programme>
+<programme start="20261217013000 +0000" stop="20261217020000 +0000" channel="CaracolTV.co"><title lang="es">Última edición</title></programme>
+<programme start="20261217020000 +0000" stop="20261217024500 +0000" channel="CaracolTV.co"><title lang="es">Corazón Guerrero</title><desc lang="es">Un hombre que vio morir a su padre cuando era niño reúne a sus hermanos menores para vengarse del hombre que asesinó a su padre y destruyó a su familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/corazon_guerrero.jpg</image></programme>
+<programme start="20261217024500 +0000" stop="20261217030000 +0000" channel="CaracolTV.co"><title lang="es">Televentas</title></programme>
+<programme start="20261217030000 +0000" stop="20261217033000 +0000" channel="CaracolTV.co"><title lang="es">El diario de Diana</title></programme>
+<programme start="20261217033000 +0000" stop="20261217061500 +0000" channel="CaracolTV.co"><title lang="es">También Caerás</title></programme>
+<programme start="20261215050000 +0000" stop="20261215061000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
+<programme start="20261215061000 +0000" stop="20261215070000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20261215070000 +0000" stop="20261215080000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
+<programme start="20261215080000 +0000" stop="20261215090000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261215090000 +0000" stop="20261215113000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
+<programme start="20261215113000 +0000" stop="20261215143000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
+<programme start="20261215143000 +0000" stop="20261215163000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261215163000 +0000" stop="20261215173000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261215173000 +0000" stop="20261215190000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261215190000 +0000" stop="20261215210000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261215210000 +0000" stop="20261215220000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261215220000 +0000" stop="20261215230000 +0000" channel="RCN.co"><title lang="es">Ana de nadie</title></programme>
+<programme start="20261215230000 +0000" stop="20261216010000 +0000" channel="RCN.co"><title lang="es">Masterchef Celebrity Colombia</title></programme>
+<programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="RCN.co"><title lang="es">Enfermeras</title></programme>
+<programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="RCN.co"><title lang="es">Los Comediantes de La Noche</title></programme>
+<programme start="20261216030000 +0000" stop="20261216043000 +0000" channel="RCN.co"><title lang="es">Amor a la plancha</title></programme>
+<programme start="20261216043000 +0000" stop="20261216053000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216043000 +0000" stop="20261216053000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216053000 +0000" stop="20261216061000 +0000" channel="RCN.co"><title lang="es">Programación no disponible</title></programme>
+<programme start="20261216061000 +0000" stop="20261216070000 +0000" channel="RCN.co"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20261216070000 +0000" stop="20261216080000 +0000" channel="RCN.co"><title lang="es">Noticiero de alerta</title></programme>
+<programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216090000 +0000" stop="20261216113000 +0000" channel="RCN.co"><title lang="es">Mañana express</title></programme>
+<programme start="20261216113000 +0000" stop="20261216131000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
+<programme start="20261216131000 +0000" stop="20261216132000 +0000" channel="RCN.co"><title lang="es">Novena de Aguinaldo</title></programme>
+<programme start="20261216132000 +0000" stop="20261216143000 +0000" channel="RCN.co"><title lang="es">Buen día, Colombia</title></programme>
+<programme start="20261216143000 +0000" stop="20261216163000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216163000 +0000" stop="20261216173000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261216173000 +0000" stop="20261216190000 +0000" channel="RCN.co"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="RCN.co"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="RCN.co"><title lang="es">Ana de nadie</title></programme>
+<programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="RCN.co"><title lang="es">Masterchef Celebrity Colombia</title></programme>
+<programme start="20261217010000 +0000" stop="20261217013000 +0000" channel="RCN.co"><title lang="es">Enfermeras</title></programme>
+<programme start="20261217013000 +0000" stop="20261217020000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
+<programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="RCN.co"><title lang="es">Los Comediantes de La Noche</title></programme>
+<programme start="20261217030000 +0000" stop="20261217043000 +0000" channel="RCN.co"><title lang="es">Amor a la Plancha</title></programme>
+<programme start="20261217043000 +0000" stop="20261217053000 +0000" channel="RCN.co"><title lang="es">Noticias RCN</title></programme>
 </tv>
