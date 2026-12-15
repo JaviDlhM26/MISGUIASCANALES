@@ -1,5 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co">Caracol TV</channel>
-  <channel site="gatotv.com" site_id="rcn_colombia" lang="es" xmltv_id="RCN.co">Canal RCN</channel>
+  <!-- Nacionales y Regionales (mi.tv Colombia) -->
+  <channel site="mi.tv" site_id="co#caracol" lang="es" xmltv_id="CaracolTV.co">Caracol TV</channel>
+  <channel site="mi.tv" site_id="co#rcn" lang="es" xmltv_id="RCN.co">Canal RCN</channel>
+  <channel site="mi.tv" site_id="co#telecaribe" lang="es" xmltv_id="Telecaribe.co">Telecaribe</channel>
+  <channel site="mi.tv" site_id="co#rcn-novelas" lang="es" xmltv_id="RCNNovelas.co">RCN Novelas</channel>
+
+  <!-- Internacionales Colombia (gatotv.com) -->
+  <channel site="gatotv.com" site_id="caracol_internacional" lang="es" xmltv_id="CaracolInternacional.co">Caracol Internacional</channel>
+  <channel site="gatotv.com" site_id="rcn_nuestra_tele_internacional" lang="es" xmltv_id="RCNNuestraTele.co">RCN Nuestra Tele Internacional</channel>
+
+  <!-- Noticias (mi.tv Colombia) -->
+  <channel site="mi.tv" site_id="co#nuestra-tele-noticias-24hs" lang="es" xmltv_id="NTN24.co">NTN24</channel>
+
+  <!-- Deportes (mi.tv, winplay.co, gatotv.com y epgshare01.online) -->
+  <channel site="mi.tv" site_id="co#win-sports" lang="es" xmltv_id="WinSports.co">Win Sports</channel>
+  <channel site="winplay.co" site_id="winsportsplus" lang="es" xmltv_id="WinPlusFutbol.co">Win+ Fútbol</channel>
+  <channel site="epgshare01.online" site_id="CO1#DSPORTS.(COL).(DTSC).co" lang="es" xmltv_id="DSports.co">DSports</channel>
+  <channel site="epgshare01.online" site_id="CO1#DSPORTS.2.(DTS2).co" lang="es" xmltv_id="DSports2.co">DSports 2</channel>
+  <channel site="epgshare01.online" site_id="CO1#DSPORTS.+(DTS+).co" lang="es" xmltv_id="DSportsPlus.co">DSports+</channel>
+  <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="ESPN.co">ESPN</channel>
+  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="ESPN2.co">ESPN 2</channel>
+  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="ESPN3.co">ESPN 3</channel>
+  <channel site="gatotv.com" site_id="espn_4_colombia" lang="es" xmltv_id="ESPN4.co">ESPN 4</channel>
+  <channel site="gatotv.com" site_id="espn_5_colombia" lang="es" xmltv_id="ESPN5.co">ESPN 5</channel>
+  <channel site="gatotv.com" site_id="espn_6_colombia" lang="es" xmltv_id="ESPN6.co">ESPN 6</channel>
+  <channel site="gatotv.com" site_id="espn_7_colombia" lang="es" xmltv_id="ESPN7.co">ESPN 7</channel>
+  <channel site="gatotv.com" site_id="espn_premium_chile" lang="es" xmltv_id="ESPNPremium.cl">ESPN Premium</channel>
+  <channel site="mi.tv" site_id="co#fox-sports" lang="es" xmltv_id="FoxSports.co">Fox Sports</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-2" lang="es" xmltv_id="FoxSports2.co">Fox Sports 2</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-3" lang="es" xmltv_id="FoxSports3.co">Fox Sports 3</channel>
+
+  <!-- Cine, Series e Infantil (mi.tv Colombia) -->
+  <channel site="mi.tv" site_id="co#fox" lang="es" xmltv_id="StarChannel.co">Star Channel</channel>
+  <channel site="mi.tv" site_id="co#fx" lang="es" xmltv_id="FX.co">FX</channel>
+  <channel site="mi.tv" site_id="co#cinecanal" lang="es" xmltv_id="Cinecanal.co">Cinecanal</channel>
+  <channel site="mi.tv" site_id="co#sony" lang="es" xmltv_id="SonyChannel.co">Sony Channel</channel>
+  <channel site="mi.tv" site_id="co#disney-multicountry" lang="es" xmltv_id="DisneyChannel.co">Disney Channel</channel>
+  <channel site="mi.tv" site_id="co#disney-jr-norte" lang="es" xmltv_id="DisneyJunior.co">Disney Junior</channel>
+  <channel site="mi.tv" site_id="co#tooncast" lang="es" xmltv_id="Tooncast.co">Tooncast</channel>
+  <channel site="mi.tv" site_id="co#hbo" lang="es" xmltv_id="HBO.co">HBO</channel>
+  <channel site="mi.tv" site_id="co#hbo-2" lang="es" xmltv_id="HBO2.co">HBO 2</channel>
+  <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="HBOFamily.co">HBO Family</channel>
 </channels>
