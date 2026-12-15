@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
   <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co">Caracol TV</channel>
+  <channel site="gatotv.com" site_id="rcn_colombia" lang="es" xmltv_id="RCN.co">Canal RCN</channel>
 </channels>
