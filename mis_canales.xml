@@ -42,4 +42,9 @@
     <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="HBOFamily.co">HBO Family</channel>
 <channel site="gatotv.com" site_id="hbo_latinoamerica" lang="es" xmltv_id="HBO.co">HBO</channel>
 <channel site="gatotv.com" site_id="hbo_2_latinoamerica" lang="es" xmltv_id="HBO2.co">HBO 2</channel>
+<channel site="gatotv.com" site_id="hbo_mundi" lang="es" xmltv_id="HBOMundi.co">HBO Mundi</channel>
+<channel site="gatotv.com" site_id="hbo_plus" lang="es" xmltv_id="HBOPlus.co">HBO+</channel>
+<channel site="gatotv.com" site_id="hbo_pop" lang="es" xmltv_id="HBOPop.co">HBO Pop</channel>
+<channel site="gatotv.com" site_id="hbo_signature_latinoamerica" lang="es" xmltv_id="HBOSignature.co">HBO Signature</channel>
+<channel site="gatotv.com" site_id="hbo_xtreme" lang="es" xmltv_id="HBOXtreme.co">HBO Xtreme</channel>
 </channels>
